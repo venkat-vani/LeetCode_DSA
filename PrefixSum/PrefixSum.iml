@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/1184-car-pooling" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/1242-matrix-block-sum" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/1435-xor-queries-of-a-subarray" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/1537-maximum-score-after-splitting-a-string" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/1694-make-sum-divisible-by-p" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/20-valid-parentheses" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/2145-grid-game" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/304-range-sum-query-2d-immutable" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/523-continuous-subarray-sum" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/53-maximum-subarray" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/966-binary-subarrays-with-sum" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../Stack/2227-sum-of-subarray-ranges" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../Stack/402-remove-k-digits" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../Stack/496-next-greater-element-i" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../Stack/503-next-greater-element-ii" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../Stack/71-simplify-path" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../Stack/739-daily-temperatures" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../Stack/85-maximal-rectangle" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../Stack/937-online-stock-span" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../Stack/943-sum-of-subarray-minimums" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
