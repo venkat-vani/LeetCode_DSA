@@ -4,30 +4,28 @@ class Solution {
 
         Stack<Integer> st = new Stack<>();
 
-        for (int i = 0; i < asteroids.length; i++) {
+        for (int asteroid : asteroids) {
 
-            while (!st.isEmpty() && st.peek() > 0 &&
-                   asteroids[i] < 0 &&
-                   st.peek() < -asteroids[i]) {
+            boolean alive = true;
 
-                st.pop();
+            while (alive && asteroid < 0 &&
+                   !st.isEmpty() && st.peek() > 0) {
+
+                if (st.peek() < -asteroid) {
+                    st.pop();
+                }
+                else if (st.peek() == -asteroid) {
+                    st.pop();
+                    alive = false;
+                }
+                else {
+                    alive = false;
+                }
             }
 
-            if (!st.isEmpty() && st.peek() > 0 &&
-                asteroids[i] < 0 &&
-                st.peek() == -asteroids[i]) {
-
-                st.pop();
-                continue;
+            if (alive) {
+                st.push(asteroid);
             }
-
-            if (!st.isEmpty() && st.peek() > 0 &&
-                asteroids[i] < 0) {
-
-                continue;
-            }
-
-            st.push(asteroids[i]);
         }
 
         int[] ans = new int[st.size()];
